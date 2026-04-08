@@ -10,14 +10,17 @@
   <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
-  <h1>Quem canta seus males espanta</h1>
-  <h2>Quem canta seus males espanta</h2>
-  <h3>Quem canta seus males espanta</h3>
-  <a href="#">link</a>
-  <ul role="list">
-    <li>
-      Item
-    </li>
-  </ul>
+  <div class="flex gap-1">
+    <a href="#" class="btn btn-sm">Label</a>
+    <span href="#" class="btn btn-md">Label</span>
+    <button href="#" class="btn btn-lg">Label</button>
+  </div>
+
+  <div class="flex gap-1">
+    <a aria-label="Label" href="#" class="btn btn-sm"></a>
+    <!-- O aria-label serve para poder colocar texto no botão que o degradê apenas no contorno-->
+    <span aria-label="Label" href="#" class="btn btn-md"></span>
+    <button aria-label="Label" href="#" class="btn btn-lg"></button>
+  </div>
 </body>
 </html>

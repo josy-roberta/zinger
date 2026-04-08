@@ -36,6 +36,18 @@
   display: none;
 }
 
+.flex {
+  display: flex;
+}
+
+.gap-1 {
+  gap:1rem;
+}
+
+.grid {
+  display: grid;
+}
+
 /* Medidas de Desktop */
 
 @media (width >= 80rem) { /* Se a tela for maior ou igual, aplique essa regra no .container */

@@ -1,0 +1,61 @@
+.btn {
+  --btn-bg-color:var(--text-color-primary) ;
+  --btn-color: var(--bg-color) ;
+  border: 0;
+  background-color: transparent;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content; /* se encaixa no conteúdo */
+  border-radius: .5rem;
+  font: var(--fw-md) var(--fs-base)/1.5rem var(--ff-sans);
+        /* regular,tamanho da fonte/line height font-family */
+  cursor: pointer;
+
+  background: var(--btn-bg-color);
+  color: var(--btn-color);
+}
+
+.btn:hover {
+  --btn-bg-color: var(--brand-gradient); /*quando hover a variavel --btn-bg-color muda para --brand-gradient*/
+  color: var(--surface-color);
+}
+
+.btn-sm {
+  padding: .5rem 1rem; /* encima/embaixo e laterais */
+  font-size: var(--fs-sm);
+}
+
+.btn-md {
+  padding: .75rem 1.5rem;
+  font-size: var(--fs-base);
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+ .btn[aria-label] { /*todo btn que tiver o aria-label crie um elemento dentro */
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      border-radius: inherit;
+      inset: 1.5px;  /* significa que todo o botão terá a cor do background-color, mas com a borda degrade */
+      background-color: var(--bg-color);
+    }
+
+
+    &::after {
+      content: attr(aria-label); /*attr pega o atributo que está o texto */
+      background: var(--btn-bg-color);
+      -webkit-background-clip: text; /*para recortar o degrade no texto */
+      background-clip: text; /*colocar junto com o -webkit-background-clip porque nem todod os navergares tem esse motor webkit */
+      color: transparent; /*se retira cor padrão do texto para o degradê aparecer */
+      /* position: relative; */
+      z-index: 1;
+    }
+}
