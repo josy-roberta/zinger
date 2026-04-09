@@ -1,0 +1,13 @@
+.social {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: block;
+}
+
+.icon-social, path {
+  fill: var(--text-color-secondary);
+}
+
+.icon,path:hover {
+  fill: url(#brand-gradient);
+}
