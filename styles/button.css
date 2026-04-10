@@ -22,6 +22,20 @@
   color: var(--surface-color);
 }
 
+.deg-text:hover {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+} 
+
+/* <defs>
+<linearGradient id="brand-gradient" x1="4.15991" y1="12" x2="19.8399" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FC4A1A"/>
+<stop offset="1" stop-color="#F7B733"/>
+</linearGradient>
+</defs> */
+
 .btn-sm {
   padding: .5rem 1rem; /* encima/embaixo e laterais */
   font-size: var(--fs-sm);
@@ -37,6 +51,7 @@
   font-size: 1.125rem;
 }
 
+/* O aria-label serve para poder colocar texto no botão que o degradê apenas no contorno */
  .btn[aria-label] { /*todo btn que tiver o aria-label crie um elemento dentro */
     position: relative;
 
@@ -58,4 +73,19 @@
       /* position: relative; */
       z-index: 1;
     }
+}
+
+/* Medidas para Desktop */
+
+@midia (width >= 80em) {
+
+.btn-sm {
+  padding: .75rem 1.5rem; /* encima/embaixo e laterais */
+  font-size: var(--fs-base);
+}
+
+.btn-md {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
 }

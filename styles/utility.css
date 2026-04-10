@@ -22,6 +22,7 @@
 .container {
   --max-width: 375px; /* máximo de largura do mobile */
   width: min(var(--max-width), 100% - var(--px-lg) * 2) ;
+  margin-inline: auto ;
   /* Deixa a largura crescer até 375px de largura, mas sempre deixando 1.5remp livres de cada lado(*2)
   ex:min(90px, 100%)
   ;  se o espaço for maior que 90px o navegador usa 90, se for menor que 90px, ele todo espaço que tiver(100%) */
@@ -40,8 +41,16 @@
   display: flex;
 }
 
+.items-center {
+  align-items: center;
+}
+
 .gap-1 {
   gap:1rem;
+}
+
+.gap-1\.5 {
+  gap:1.5rem;
 }
 
 .grid {

@@ -1,0 +1,5 @@
+header {
+   & a:first-child {  /*primeiro link, que é a logo */
+    margin-right: auto;
+   }
+}

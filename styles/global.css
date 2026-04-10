@@ -80,12 +80,7 @@ a {
   color: inherit;
 }
 
-a:hover {
-  background: var(--brand-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
+
 
 ul[role="list"] {
   list-style: none; /*tira a bolinha, porem tem navegadores que não identificm mais como lista, por isso colocar o atributo role="list", no html da ul */
