@@ -80,10 +80,13 @@ a {
   color: inherit;
 }
 
-
-
 ul[role="list"] {
   list-style: none; /*tira a bolinha, porem tem navegadores que não identificm mais como lista, por isso colocar o atributo role="list", no html da ul */
+}
+
+img {
+  max-width: 100%;
+  display: inline-block;
 }
 
 /* Resposividade para o Desktop */
