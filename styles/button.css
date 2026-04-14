@@ -59,7 +59,7 @@
       content: "";
       position: absolute;
       border-radius: inherit;
-      inset: 1.5px;  /* significa que todo o botão terá a cor do background-color, mas com a borda degrade */
+      inset: 1px;  /* significa que todo o botão terá a cor do background-color, mas com a borda degrade */
       background-color: var(--bg-color);
     }
 
