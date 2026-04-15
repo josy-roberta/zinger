@@ -52,6 +52,7 @@ html {
   color: var(--text-color-primary);
 
   overflow-x: hidden;
+  scroll-behavior: smooth; /* movimento na tela quando clica no link */
 }
 
 body {
